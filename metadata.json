@@ -1,0 +1,6 @@
+{
+  "name": "Clay Art Studio 3D",
+  "description": "Interactive 3D pottery wheel shaping, ceramic painting, and glazing studio simulator game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
